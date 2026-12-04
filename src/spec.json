@@ -33,7 +33,11 @@
         "Data sopralluogo",
         "Stato",
         "Conformità affidamento",
-        "Motivazione conformità"
+        "Motivazione conformità",
+        "Stanziamento (€)",
+        "Somma impegnata (€)",
+        "Somma liquidata (€)",
+        "Somma libera (€)"
       ],
       "rows": [
         [
@@ -44,7 +48,11 @@
           "18/06/2025",
           "Sopralluogo da fare",
           "Dubbia conformità",
-          "Sopralluogo previsto; mancano atti e storico. Verificare artt. 17, 49 e 50."
+          "Sopralluogo previsto; mancano atti e storico. Verificare artt. 17, 49 e 50.",
+          "20",
+          "10",
+          "5",
+          "5"
         ],
         [
           "MT-105",
@@ -54,7 +62,11 @@
           "19/06/2025",
           "In istruttoria",
           "Dubbia conformità",
-          "Istruttoria aperta; mancano scelta e storico. Verificare artt. 17, 49 e 50."
+          "Istruttoria aperta; mancano scelta e storico. Verificare artt. 17, 49 e 50.",
+          "15",
+          "5",
+          "0",
+          "10"
         ],
         [
           "MT-106",
@@ -64,7 +76,11 @@
           "20/06/2025",
           "Lavori in corso",
           "Dubbia conformità",
-          "Lavori avviati; atti non disponibili. Verificare artt. 17, 49 e 50."
+          "Lavori avviati; atti non disponibili. Verificare artt. 17, 49 e 50.",
+          "10",
+          "0",
+          "0",
+          "10"
         ],
         [
           "MT-107",
@@ -74,7 +90,11 @@
           "21/06/2025",
           "Da affidare",
           "Dubbia conformità",
-          "Da affidare; definire importo e rotazione. Verificare artt. 17, 49 e 50."
+          "Da affidare; definire importo e rotazione. Verificare artt. 17, 49 e 50.",
+          "15",
+          "5",
+          "0",
+          "10"
         ],
         [
           "MT-108",
@@ -84,7 +104,11 @@
           "23/06/2025",
           "In istruttoria",
           "Dubbia conformità",
-          "Mancano procedura e dati sull'uscente. Verificare artt. 17, 49 e 50."
+          "Mancano procedura e dati sull'uscente. Verificare artt. 17, 49 e 50.",
+          "10",
+          "0",
+          "0",
+          "10"
         ],
         [
           "MT-109",
@@ -94,7 +118,11 @@
           "24/06/2025",
           "Lavori in corso",
           "Dubbia conformità",
-          "Lavori in corso; acquisire atti e deroghe. Verificare artt. 17, 49 e 50."
+          "Lavori in corso; acquisire atti e deroghe. Verificare artt. 17, 49 e 50.",
+          "10",
+          "5",
+          "5",
+          "0"
         ],
         [
           "MT-110",
@@ -104,7 +132,11 @@
           "25/06/2025",
           "Da chiudere",
           "Dubbia conformità",
-          "Chiusura operativa non prova conformità. Verificare artt. 17, 49 e 50."
+          "Chiusura operativa non prova conformità. Verificare artt. 17, 49 e 50.",
+          "10",
+          "0",
+          "0",
+          "10"
         ],
         [
           "MT-111",
@@ -114,7 +146,11 @@
           "26/06/2025",
           "Sopralluogo da fare",
           "Dubbia conformità",
-          "Sopralluogo previsto; acquisire fascicolo. Verificare artt. 17, 49 e 50."
+          "Sopralluogo previsto; acquisire fascicolo. Verificare artt. 17, 49 e 50.",
+          "10",
+          "5",
+          "0",
+          "5"
         ]
       ],
       "form": [
@@ -137,7 +173,8 @@
             ]
           }
         ]
-      }
+      },
+      "chartColumn": 5
     },
     {
       "id": "fasi-e-scadenze",
@@ -642,7 +679,7 @@
   ],
   "layout": "cruscotto",
   "theme": {
-    "palette": "terracotta",
+    "palette": "blu-istituzionale",
     "fonts": "classico"
   },
   "custom": [
