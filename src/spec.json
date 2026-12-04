@@ -1,0 +1,408 @@
+{
+  "title": "Coordinamento manutenzioni stradali",
+  "description": "Segui le segnalazioni, coordina le fasi di manutenzione e tieni sotto controllo scadenze e aggiornamenti ai cittadini.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "coordinamento",
+      "title": "Coordinamento",
+      "description": "Quadro delle pratiche, delle scadenze e dei controlli da fare.",
+      "metrics": [
+        {
+          "label": "Pratiche in istruttoria",
+          "value": "8"
+        },
+        {
+          "label": "Sopralluoghi della settimana",
+          "value": "4"
+        },
+        {
+          "label": "Cantieri aperti",
+          "value": "3"
+        },
+        {
+          "label": "Segnalazioni da chiudere",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Tipo intervento",
+        "Indirizzo",
+        "Tecnico incaricato",
+        "Data sopralluogo",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "MT-104",
+          "Riparazione buca",
+          "Via delle Vele 12",
+          "Lumo Reni",
+          "18/06/2025",
+          "Sopralluogo da fare"
+        ],
+        [
+          "MT-105",
+          "Ripristino marciapiede",
+          "Piazza dei Nubi 4",
+          "Vela Tori",
+          "19/06/2025",
+          "In istruttoria"
+        ],
+        [
+          "MT-106",
+          "Messa in sicurezza",
+          "Via del Salice 8",
+          "Nubi Sera",
+          "20/06/2025",
+          "Lavori in corso"
+        ],
+        [
+          "MT-107",
+          "Riparazione buca",
+          "Vicolo delle Lanterne 3",
+          "Lumo Reni",
+          "21/06/2025",
+          "Da affidare"
+        ],
+        [
+          "MT-108",
+          "Ripristino asfalto",
+          "Via dei Gelsi 21",
+          "Vela Tori",
+          "23/06/2025",
+          "In istruttoria"
+        ],
+        [
+          "MT-109",
+          "Riparazione cordolo",
+          "Strada delle Fonti 6",
+          "Nubi Sera",
+          "24/06/2025",
+          "Lavori in corso"
+        ],
+        [
+          "MT-110",
+          "Controllo segnaletica",
+          "Via del Prato 15",
+          "Lumo Reni",
+          "25/06/2025",
+          "Da chiudere"
+        ],
+        [
+          "MT-111",
+          "Ripristino marciapiede",
+          "Vicolo del Ponte 2",
+          "Vela Tori",
+          "26/06/2025",
+          "Sopralluogo da fare"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Tipo intervento",
+        "Indirizzo",
+        "Tecnico incaricato",
+        "Data sopralluogo",
+        "Stato"
+      ]
+    },
+    {
+      "id": "fasi-e-scadenze",
+      "title": "Fasi e scadenze",
+      "description": "Controlla i passaggi da completare e intervieni prima che una scadenza sia vicina.",
+      "metrics": [
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Controlli da fare",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Fase",
+        "Scadenza",
+        "Responsabile",
+        "Controllo da fare",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "MT-104",
+          "Sopralluogo",
+          "20/06/2025",
+          "Lumo Reni",
+          "Verificare il tratto stradale",
+          "Da fare"
+        ],
+        [
+          "MT-105",
+          "Valutazione",
+          "21/06/2025",
+          "Vela Tori",
+          "Confermare il tipo di intervento",
+          "In corso"
+        ],
+        [
+          "MT-106",
+          "Avvio lavori",
+          "22/06/2025",
+          "Nubi Sera",
+          "Controllare la messa in sicurezza",
+          "Da fare"
+        ],
+        [
+          "MT-107",
+          "Stima intervento",
+          "23/06/2025",
+          "Lumo Reni",
+          "Raccogliere i documenti degli uffici",
+          "In attesa"
+        ],
+        [
+          "MT-108",
+          "Affidamento",
+          "24/06/2025",
+          "Vela Tori",
+          "Verificare i passaggi richiesti",
+          "Da fare"
+        ],
+        [
+          "MT-109",
+          "Verifica lavori",
+          "25/06/2025",
+          "Nubi Sera",
+          "Confermare il ripristino",
+          "In corso"
+        ],
+        [
+          "MT-110",
+          "Chiusura",
+          "26/06/2025",
+          "Lumo Reni",
+          "Registrare l'esito",
+          "Da fare"
+        ],
+        [
+          "MT-111",
+          "Sopralluogo",
+          "27/06/2025",
+          "Vela Tori",
+          "Verificare il marciapiede",
+          "Da fare"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Fase",
+        "Scadenza",
+        "Responsabile",
+        "Controllo da fare",
+        "Stato"
+      ]
+    },
+    {
+      "id": "aggiornamenti-cittadini",
+      "title": "Aggiornamenti ai cittadini",
+      "description": "Registra gli aggiornamenti da inviare a chi ha segnalato il problema, compresa la conferma della riparazione.",
+      "metrics": [
+        {
+          "label": "Aggiornamenti da inviare",
+          "value": "4"
+        },
+        {
+          "label": "Problemi risolti da confermare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Pratica",
+        "Segnalazione",
+        "Aggiornamento",
+        "Data",
+        "Esito lavori",
+        "Stato avviso"
+      ],
+      "rows": [
+        [
+          "MT-104",
+          "Buca sulla carreggiata",
+          "Sopralluogo programmato",
+          "18/06/2025",
+          "Da verificare",
+          "Da inviare"
+        ],
+        [
+          "MT-105",
+          "Marciapiede sconnesso",
+          "Verifica in corso",
+          "19/06/2025",
+          "Da verificare",
+          "In attesa"
+        ],
+        [
+          "MT-106",
+          "Tratto stradale deteriorato",
+          "Intervento avviato",
+          "20/06/2025",
+          "Lavori in corso",
+          "Inviato"
+        ],
+        [
+          "MT-107",
+          "Buca vicino all'incrocio",
+          "Segnalazione presa in carico",
+          "21/06/2025",
+          "Da verificare",
+          "Da inviare"
+        ],
+        [
+          "MT-108",
+          "Asfalto danneggiato",
+          "Intervento in programmazione",
+          "23/06/2025",
+          "Da verificare",
+          "In attesa"
+        ],
+        [
+          "MT-109",
+          "Cordolo danneggiato",
+          "Riparazione completata",
+          "24/06/2025",
+          "Risolto",
+          "Da inviare"
+        ],
+        [
+          "MT-110",
+          "Segnaletica poco visibile",
+          "Controllo richiesto",
+          "25/06/2025",
+          "Da verificare",
+          "Inviato"
+        ],
+        [
+          "MT-111",
+          "Marciapiede da riparare",
+          "Riparazione completata",
+          "26/06/2025",
+          "Risolto",
+          "Inviato"
+        ]
+      ],
+      "form": [
+        "Pratica",
+        "Segnalazione",
+        "Aggiornamento",
+        "Data",
+        "Esito lavori",
+        "Stato avviso"
+      ]
+    },
+    {
+      "id": "regole-di-manutenzione",
+      "title": "Regole di manutenzione",
+      "description": "Raccogli le fasi proposte per rendere chiaro il percorso, i controlli e i tempi di ogni intervento.",
+      "metrics": [
+        {
+          "label": "Fasi raccolte",
+          "value": "6"
+        },
+        {
+          "label": "Regole da rivedere",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Fase",
+        "Quando si applica",
+        "Azione",
+        "Responsabile",
+        "Tempo previsto",
+        "Stato regola"
+      ],
+      "rows": [
+        [
+          "Presa in carico",
+          "Alla ricezione della segnalazione",
+          "Aprire una pratica e assegnare un numero",
+          "Ufficio tecnico",
+          "Entro 2 giorni",
+          "Da rivedere"
+        ],
+        [
+          "Sopralluogo",
+          "Quando serve verificare il problema",
+          "Registrare esito e data",
+          "Tecnico incaricato",
+          "Entro 5 giorni",
+          "Proposta"
+        ],
+        [
+          "Valutazione",
+          "Dopo il sopralluogo",
+          "Definire priorità e intervento",
+          "Responsabile ufficio",
+          "Entro 3 giorni",
+          "Proposta"
+        ],
+        [
+          "Coordinamento",
+          "Prima dell'avvio",
+          "Raccogliere i documenti degli uffici coinvolti",
+          "Segretario",
+          "Prima dell'avvio",
+          "Da rivedere"
+        ],
+        [
+          "Avviso",
+          "Quando cambia lo stato",
+          "Aggiornare chi ha segnalato",
+          "Ufficio tecnico",
+          "A ogni passaggio",
+          "Proposta"
+        ],
+        [
+          "Verifica finale",
+          "Dopo i lavori",
+          "Confermare che il problema è risolto",
+          "Tecnico incaricato",
+          "Entro 2 giorni",
+          "Proposta"
+        ],
+        [
+          "Chiusura",
+          "Dopo la verifica finale",
+          "Registrare l'esito e inviare l'avviso",
+          "Ufficio tecnico",
+          "Entro 2 giorni",
+          "Proposta"
+        ],
+        [
+          "Controllo scadenze",
+          "Durante tutta la pratica",
+          "Segnalare in anticipo i termini vicini",
+          "Responsabile ufficio",
+          "Ogni settimana",
+          "Proposta"
+        ]
+      ],
+      "form": [
+        "Fase",
+        "Quando si applica",
+        "Azione",
+        "Responsabile",
+        "Tempo previsto",
+        "Stato regola"
+      ]
+    }
+  ],
+  "layout": "cruscotto",
+  "theme": {
+    "palette": "terracotta",
+    "fonts": "classico"
+  }
+}
